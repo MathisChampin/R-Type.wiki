@@ -1,15 +1,44 @@
-# Game Design
+# R-Type
 
-## Présentation du Jeu
-R-Type est un jeu de type shoot'em up spatial. Le joueur contrôle un vaisseau spatial dans une galaxie envahie par des ennemis extraterrestres.
+## Présentation du Projet
 
-## Mécaniques de Jeu
-- Déplacement en 2D.
-- Tir principal avec amélioration (power-ups).
-- Ennemi boss à la fin de chaque niveau.
+**R-Type** est un projet de jeu vidéo basé sur le célèbre jeu d'arcade du même nom. Il s'agit d'un shoot'em up spatial dans lequel les joueurs contrôlent un vaisseau et affrontent des ennemis tout en progressant à travers différents niveaux.
 
-## Histoire
-L'univers est menacé par l'empire Bydo. Votre mission est de détruire leurs bases et de sauver la galaxie.
+### Objectifs
+- Recréer l'expérience de jeu emblématique de R-Type.
+- Proposer un mode multijoueur en réseau, permettant à plusieurs joueurs de collaborer ou de s'affronter.
+- Appliquer une architecture client-serveur robuste pour gérer les parties.
 
-## Diagramme des Interactions
-![Game Design Diagram](url_du_diagramme)
+### Fonctionnalités principales
+- **Graphismes en 2D** : Utilisation de la bibliothèque **SFML** pour le rendu.
+- **Mode multijoueur** : Connexion des clients au serveur pour synchroniser les parties.
+- **Protocoles de communication personnalisés** : Gestion efficace des échanges client-serveur.
+- **Gameplay immersif** : Ennemis variés, power-ups, et combats de boss.
+
+### Technologies utilisées
+- **Langage** : C++ (norme C++20).
+- **Bibliothèques** :
+  - **SFML** : Rendu graphique.
+  - **Boost.Asio** : Gestion réseau.
+- **Outils** :
+  - **CMake** : Configuration du projet.
+  - **cmake.cpm** : Gestion des dépendances.
+
+---
+
+## Lancement du Projet
+
+### Prérequis
+Avant de lancer le projet, assurez-vous d'avoir installé les outils et bibliothèques nécessaires :
+- **CMake** : Version 3.17.0 ou supérieure.
+- **CPM** : Pour gérer les dépendances.
+- **Compilateur** : Compatible avec C++20.
+- **SFML** et **Boost.Asio** : Bibliothèques utilisées dans le projet.
+
+### Étapes de Compilation
+
+1. **Cloner le Dépôt** :
+   ```bash
+   git clone https://github.com/MathisChampin/R-Type.git
+   cd R-Type
+   Make 
