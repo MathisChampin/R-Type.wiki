@@ -115,13 +115,6 @@ Vous pouvez consulter le lien pour plus de détails sur la norme de commit ici :
 Le style de codage C++20 utilisé par **cppcheck** pour l’analyse du code est disponible ici : [C++20 Coding Style](https://github.com/danmar/cppcheck/blob/main/man/manual.md).
 
 ---
-
-### Licence
-
-Ce projet est sous **Licence MIT**, voir le fichier `LICENSE` pour plus de détails.
-
----
-
 ## Contributeurs
 
 Merci à tous les contributeurs qui ont participé à ce projet :
