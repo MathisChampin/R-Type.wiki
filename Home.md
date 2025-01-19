@@ -1,5 +1,5 @@
 # R-Type
-
+![Screencastfrom2025-01-1903-24-50online-video-cutter com-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/9f051d95-89f2-4371-a7a1-f0caf11e930c)
 ## Présentation du Projet
 
 **R-Type** est un projet de jeu vidéo basé sur le célèbre jeu d'arcade du même nom. Il s'agit d'un shoot'em up spatial dans lequel les joueurs contrôlent un vaisseau et affrontent des ennemis tout en progressant à travers différents niveaux.
