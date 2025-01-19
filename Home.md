@@ -5,6 +5,10 @@
 
 Ce repo contient la structure d’un projet **R-Type** avec un **client**, **serveur**, et un **ECS** chacun dans son propre répertoire. Le projet utilise **CMake** pour gérer la configuration et la compilation. Le projet est compilable sur Linux et Windows.
 
+# Compatibilité :
+
+Linux & WINDOWS par Cmake
+
 ## Structure du projet
 
 ### ECS (Entity-Component-System)
@@ -117,6 +121,7 @@ Vous pouvez consulter le lien pour plus de détails sur la norme de commit ici :
 Le style de codage C++20 utilisé par **cppcheck** pour l’analyse du code est disponible ici : [C++20 Coding Style](https://github.com/danmar/cppcheck/blob/main/man/manual.md).
 
 ---
+
 ## Contributeurs
 
 Merci à tous les contributeurs qui ont participé à ce projet :
@@ -126,5 +131,3 @@ Merci à tous les contributeurs qui ont participé à ce projet :
 - **Arthur Baudelot**
 - **Pablo Peiro**
 - **Alexandre Lorgeoux**
-
----
